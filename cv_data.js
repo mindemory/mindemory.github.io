@@ -114,7 +114,7 @@ const CV_DATA = {
     },
     {
       "name": "Alexαndria",
-      "description": "Social network for researchers built around their reference libraries: a map of what each person reads, new papers picked from it, and a page for every paper where readers shelve, review and discuss it.",
+      "description": "A free home for researchers built around papers: bring your library, and it finds you new papers, people reading the same things as you, and a place to talk about them.",
       "status": "Live",
       "url": "https://www.alexandriasocial.net/",
       "url_text": "alexandriasocial.net"
@@ -240,6 +240,16 @@ const CV_DATA = {
     }
   ],
   "professional_experience": [
+    {
+      "institution": "Alexandria Social Inc.",
+      "location": "Hanover, NH",
+      "roles": [
+        {
+          "role": "Founder",
+          "date": "Nov 2026 – Present"
+        }
+      ]
+    },
     {
       "institution": "Meta Reality Labs",
       "location": "Burlingame, CA",

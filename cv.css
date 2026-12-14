@@ -303,6 +303,14 @@ body::before {
     margin-bottom: 1rem;
 }
 
+.cv-main-header .affiliation:not(:last-child) {
+    margin-bottom: 0.6rem;
+}
+
+.cv-main-header .subtitle a {
+    color: inherit;
+}
+
 .contact-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
