@@ -123,7 +123,7 @@ const CV_DATA = {
     },
     {
       "name": "Alexαndria",
-      "description": "A free home for researchers built around papers: bring your library, and it finds you new papers, people reading the same things as you, and a place to talk about them.",
+      "description": "A free home for researchers built around papers.",
       "status": "Live",
       "url": "https://www.alexandriasocial.net/",
       "url_text": "alexandriasocial.net"
