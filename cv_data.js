@@ -87,7 +87,7 @@ const CV_DATA = {
       "title": "Delay-period beta-band activity in human visual cortex carries the content of spatial working memory",
       "journal": "bioRxiv",
       "status": "Under review at Journal of Neurophysiology",
-      "url": "https://www.biorxiv.org/content/10.64898/2026.06.05.730488v1"
+      "url": "https://www.biorxiv.org/content/10.64898/2026.06.05.730488v2"
     },
     {
       "authors": "Dake M. , Curtis C. E.",

@@ -338,7 +338,7 @@ def main():
                 if "Nature Communications" in journal:
                     url = "https://www.nature.com/articles/s41467-025-57882-8"
                 elif "bioRxiv" in journal:
-                    url = "https://www.biorxiv.org/content/10.64898/2026.06.05.730488v1"
+                    url = "https://www.biorxiv.org/content/10.64898/2026.06.05.730488v2"
 
                 publications.append({
                     "authors": authors.strip(),
