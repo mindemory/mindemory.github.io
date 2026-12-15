@@ -82,19 +82,11 @@ const CV_DATA = {
   ],
   "publications": [
     {
-      "authors": "Dake M. , Curtis C. E.",
-      "year": "2026",
-      "title": "Delay-period beta-band activity in human visual cortex carries the content of spatial working memory",
-      "journal": "",
-      "status": "Under review",
-      "url": ""
-    },
-    {
       "authors": "Dake M. , Dandekar S., Curtis C. E.",
       "year": "2026",
-      "title": "Neural synchrony between prefrontal and visual cortex supports visual working memory",
+      "title": "Delay-period beta-band activity in human visual cortex carries the content of spatial working memory",
       "journal": "bioRxiv",
-      "status": "In revision at Journal of Neurophysiology",
+      "status": "Under review at Journal of Neurophysiology",
       "url": "https://www.biorxiv.org/content/10.64898/2026.06.05.730488v1"
     },
     {
