@@ -312,9 +312,9 @@ def main():
                 authors = entry[:year_match.start()].strip().rstrip(",")
                 rest = entry[year_match.end():].strip().rstrip(".")
 
-                # Pull out a trailing status, e.g. "In revision at Journal of Neurophysiology"
+                # Pull out a trailing status, e.g. "In revision at Journal of Neurophysiology" or "Under review"
                 status = ""
-                status_match = re.search(r'\.?\s*(In revision at [^.]+)$', rest)
+                status_match = re.search(r'\.?\s*(In revision at [^.]+|Under review(?: at [^.]+)?|Submitted(?: to [^.]+)?)$', rest)
                 if status_match:
                     status = status_match.group(1).strip()
                     rest = rest[:status_match.start()].strip().rstrip(".")

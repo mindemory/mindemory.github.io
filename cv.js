@@ -102,7 +102,7 @@ function renderPublications() {
     container.innerHTML = CV_DATA.publications.map(pub => {
         const badgeClass = pub.journal === 'Nature Communications' ? 'badge-journal' :
                            pub.journal === 'bioRxiv' ? 'badge-preprint' : 'badge-prep';
-        const badgeText = pub.journal || 'In Preparation';
+        const badgeText = pub.journal || pub.status || 'In Preparation';
         
         let linksHtml = '';
         if (pub.url) {
@@ -120,7 +120,7 @@ function renderPublications() {
                     <span class="pub-year">${pub.year}</span>
                 </div>
                 <p class="pub-citation">
-                    <strong>${pub.authors}</strong> (${pub.year}). ${pub.title}. <em>${pub.journal}</em>.${pub.status ? ' ' + pub.status + '.' : ''}
+                    <strong>${pub.authors}</strong> (${pub.year}). ${pub.title}.${pub.journal ? ' <em>' + pub.journal + '</em>.' : ''}${pub.status ? ' ' + pub.status + '.' : ''}
                 </p>
                 ${linksHtml ? `<div class="pub-links no-print">${linksHtml}</div>` : ''}
             </div>
