@@ -146,7 +146,7 @@ def main():
         "contact": {
             "website": "mindemory.io",
             "email": "mrugank.dake@dartmouth.edu",
-            # "company_email" held until the OPT employer report is approved
+            "company_email": "mrugank.dake@alexandriasocial.net",
             "github": "github.com/mindemory",
             "location": "Hanover, NH"
         }
