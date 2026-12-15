@@ -27,6 +27,8 @@ def clean_text(text):
     text = text.replace("˜", "~")
     text = text.replace("∼", "~")
     text = text.replace("( ~", "(~")
+    # Text extraction can drop the space before "~", e.g. "in~5 min"
+    text = re.sub(r'([A-Za-z])~(\d)', r'\1 ~\2', text)
     text = re.sub(r'[ \t]+', ' ', text)
     return text.strip()
 

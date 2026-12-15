@@ -109,14 +109,14 @@ const CV_DATA = {
   "software": [
     {
       "name": "pRF fitting toolbox",
-      "description": "JAX-based toolbox for population receptive field (pRF) modeling of fMRI data using the compressive spatial summation (CSS) model; fits a full volumetric dataset in ~5 min on a single GPU.",
+      "description": "JAX toolbox for fMRI population receptive field (pRF) modeling; fits a full volumetric dataset in ~5 min on one GPU.",
       "status": "In development",
       "url": "",
       "url_text": ""
     },
     {
       "name": "MCN Network Graph",
-      "description": "Interactive 2D and 3D visualization of the research network of the MBL Methods in Computational Neuroscience cohorts.",
+      "description": "Interactive 2D and 3D network of the MBL Methods in Computational Neuroscience cohorts.",
       "status": "",
       "url": "https://www.mindemory.io/projects/mcn-network.html",
       "url_text": "mindemory.io/projects/mcn-network"
@@ -130,14 +130,14 @@ const CV_DATA = {
     },
     {
       "name": "Notion Paperpile Integration",
-      "description": "Turns a Paperpile library into a Notion reading list, and maps it by topic and coauthorship in 2D and 3D.",
+      "description": "Turns a Paperpile library into a Notion reading list, mapped by topic.",
       "status": "",
       "url": "https://github.com/mindemory/notion_paperpile",
       "url_text": "github.com/mindemory/notion_paperpile"
     },
     {
       "name": "EEG/MEG Methods course materials",
-      "description": "Open tutorials and analysis notebooks for the NYU iEEG/EEG/MEG Methods PhD course (2024).",
+      "description": "Open notebooks for the NYU iEEG/EEG/MEG Methods PhD course (2024).",
       "status": "",
       "url": "https://github.com/mindemory/EEG_MEG_Methods",
       "url_text": "github.com/mindemory/EEG_MEG_Methods"
